@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/Python_Pizzeria.iml" filepath="$PROJECT_DIR$/.idea/Python_Pizzeria.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Pytest_Pizzeria.iml" filepath="$PROJECT_DIR$/.idea/Pytest_Pizzeria.iml" />
     </modules>
   </component>
 </project>
